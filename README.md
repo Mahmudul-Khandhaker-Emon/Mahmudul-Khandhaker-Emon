@@ -1,17 +1,37 @@
 # 💫 About Me:
-Hi, I'm [Your Name] 👋  
-I'm a [Your Role] from [Your Country].  
-Passionate about [Your Interests or Areas of Focus].
+Hi, I'm Mahmudul Khandhaker Emon 👋  
+I'm  from Bangladesh.  
+Passionate about Artificial Intelligent.
 
-- 🔭 I’m currently working on: [Project/Tech]
-- 🌱 I’m currently learning: [Tech or Tool]
-- 👯 I’m looking to collaborate on: [Project/Area]
-- 💬 Ask me about: [Your Skills]
-- 📫 How to reach me: [Email or social links]
-- ⚡ Fun fact: [A fun fact about you]
+-  I’m currently working on:Web-development
+-  I’m currently learning:C++,html,python
+-  How to reach me: emonishrakfatema12@gmail.com
+---
+## Skills
+
+* **Programming Languages**:
+
+  * C++
+  * C
+  * Python
+  * Java
+  * HTML
+
+* **Technologies & Concepts**:
+
+  * Object-Oriented Programming (OOP)
+  * Data Structures & Algorithms
+  * Web Development (HTML)
+  * Backend and Scripting (Python)
+  * Cross-platform Development (Java, C++)
+
+* **Tools**:
+
+  * Git & GitHub
+  * Visual Studio Code / Eclipse / IntelliJ
+  * GCC / G++ / JDK
 
 ---
-
 ## 🛠️ Languages and Tools:
 
 ![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
